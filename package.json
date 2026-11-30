@@ -1,0 +1,40 @@
+  {
+  "name": "dark-ice-lines",
+  "displayName": "Dark Ice Lines for VS Code",
+  "description": "Dark Ice Lines is a dark, high-contrast VS Code color theme .............",
+  "version": "0.1.0",
+  "publisher": "mpower-codeworks",
+  "icon": "icon.png",
+  "license": "MIT",
+  "repository": {
+      "type": "git",
+      "url": "https://github.com/mpower-codeworks/Dark-Ice-Lines.git"
+  },
+  "homepage": "https://github.com/mpower-codeworks/Dark-Ice-Lines",
+  "galleryBanner": {
+    "color": "#040408",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "high contrast",
+    "dark",
+    "ice",
+    "lines"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Dark Ice Lines",
+        "uiTheme": "hc-black",
+        "path": "./themes/dark-ice-lines.json"
+      }
+    ]
+  }
+}
