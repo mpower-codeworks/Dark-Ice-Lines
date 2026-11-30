@@ -3,7 +3,7 @@
 The syntax palette in this theme is derived from Microsoft's VS Code built-in Default High Contrast theme:
 https://github.com/microsoft/vscode/blob/main/extensions/theme-defaults/themes/hc_black.json
 
-VS Code source is licensed under the MIT License, with this notice preserved:
+VS Code source is licensed under the MIT License, with this notice preserved: 
 
 Copyright (c) Microsoft Corporation. All rights reserved.
 
